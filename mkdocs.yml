@@ -1,0 +1,5 @@
+site_name: "Feet, Inches & Flooring Square Footage Formulas"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
